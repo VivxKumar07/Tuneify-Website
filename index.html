@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuneify — Liquid Glass Music Experience for Android</title>
+  <meta name="description" content="Experience music like never before. Tuneify combines organic glassmorphism, Material Expressive layout rhythms, and seamless YouTube Music streaming with zero ads.">
+  <meta name="theme-color" content="#07120c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Glass Aura Orbs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Header / Nav -->
+  <header class="navbar-wrapper">
+    <nav class="glass-navbar">
+      <a href="#" class="brand-logo">
+        <svg class="brand-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="12" fill="#122A1C"/>
+          <path d="M10 20C10 17 12 17 12 20V20C12 23 10 23 10 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M15 20C15 13 17 13 17 20V20C17 27 15 27 15 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M20 20C20 9 22 9 22 20V20C22 31 20 31 20 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M25 20C25 14 27 14 27 20V20C27 26 25 26 25 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M30 20C30 18 32 18 32 20V20C32 22 30 22 30 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Tuneify</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#experience">Experience</a>
+        <a href="#download">Download</a>
+        <a href="#discord">Discord Community</a>
+        <a href="#community">Credits</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://discord.gg/tuneify" target="_blank" rel="noopener" class="btn-discord">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+          <span>Discord</span>
+        </a>
+        <a href="https://github.com/VivxKumar07/Tuneify" target="_blank" rel="noopener" class="btn-github">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span>Star</span>
+        </a>
+        <a href="#download" class="btn-primary-pill">
+          <span>Get v1.0.1</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="badge-dot"></span>
+          <span>Tuneify v1.0.1 Live Release</span>
+        </div>
+
+        <h1 class="hero-title">
+          Music without bounds.<br>
+          <span class="gradient-text">Pure Liquid Glass.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          An expressive, ad-free music streaming client crafted with Jetpack Compose.
+          Dynamic color extraction that lives and breathes with every beat, YouTube Music's deep catalog, and intuitive gesture navigation.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#download" class="btn-hero-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download APK</span>
+            <span class="btn-version">v1.0.1</span>
+          </a>
+
+          <a href="https://discord.gg/tuneify" target="_blank" rel="noopener" class="btn-hero-discord">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+            <span>Discord Community</span>
+          </a>
+
+          <a href="https://github.com/VivxKumar07/Tuneify" target="_blank" rel="noopener" class="btn-hero-secondary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+
+        <div class="hero-specs-row">
+          <div class="spec-item">
+            <span class="spec-value">100% Free</span>
+            <span class="spec-label">No Ads, No Subscriptions</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-value">Material Expressive</span>
+            <span class="spec-label">Fluid Glassmorphism</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-value">Android 8.0+</span>
+            <span class="spec-label">GMS & Universal Ready</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Mockup Showcase -->
+      <div class="hero-mockup-wrapper">
+        <div class="mockup-tilt-container">
+          <!-- Glass Card Player Mockup -->
+          <div class="glass-player-card">
+            <div class="player-top-bar">
+              <span class="pill-status">NOW PLAYING</span>
+              <div class="sound-wave-mini">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="player-cover-container">
+              <div class="player-cover-art">
+                <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Satranga — Animal" class="cover-image-real">
+                <div class="cover-glass-specular"></div>
+              </div>
+            </div>
+
+            <div class="player-meta">
+              <div class="meta-texts">
+                <h3 class="song-title">Satranga</h3>
+                <p class="song-artist">Arijit Singh • Animal</p>
+              </div>
+              <button class="btn-like-pill active" aria-label="Liked">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#C6F53D">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Waveform Canvas -->
+            <div class="waveform-canvas-box">
+              <canvas id="heroWaveformCanvas" width="320" height="42"></canvas>
+            </div>
+
+            <div class="player-scrubber">
+              <div class="scrub-track">
+                <div class="scrub-fill" style="width: 58%"></div>
+                <div class="scrub-thumb" style="left: 58%"></div>
+              </div>
+              <div class="scrub-times">
+                <span>2:18</span>
+                <span>4:32</span>
+              </div>
+            </div>
+
+            <div class="player-controls">
+              <button class="btn-ctl" aria-label="Shuffle">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+              </button>
+              <button class="btn-ctl" aria-label="Previous">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+              </button>
+              <button class="btn-play-hero" aria-label="Pause">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#0A1F0D"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+              </button>
+              <button class="btn-ctl" aria-label="Next">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+              </button>
+              <button class="btn-ctl" aria-label="Repeat">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section id="features" class="features-section">
+      <div class="section-header">
+        <span class="section-tag">CRAFTED FOR AUDIOPHILES</span>
+        <h2 class="section-title">Designed with Intention.<br>Built without Compromise.</h2>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Dynamic Ambient Theming</h3>
+          <p class="feature-desc">
+            The app's palette dynamically samples vibrant harmonic hues straight from the currently playing album artwork, radiating through frosted background layers and controls.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </div>
+          <h3 class="feature-title">YouTube Music Layout Rhythms</h3>
+          <p class="feature-desc">
+            Explore 4-track stack columns, compact Speed Dials, wide album carousels, and rich community playlists that keep every scroll engaging and clutter-free.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Intuitive Swipe Gestures</h3>
+          <p class="feature-desc">
+            Swipe right-to-left on the album poster to instantly slide in synchronized lyrics. Swipe left-to-right to return to full-size album artwork effortlessly.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">One-Tap Offline Downloads</h3>
+          <p class="feature-desc">
+            Download your favorite tracks and full playlists directly from the player with real-time download status indicator badges. Enjoy your music anywhere without internet.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Bit-Perfect Audio & DSP</h3>
+          <p class="feature-desc">
+            Direct USB audio support, built-in equalizer, loudness normalization, and gapless playback ensure studio-grade audio rendering tailored to your headphones.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="glass-card">
+          <div class="feature-icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6F53D" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Zero Ads. Zero Telemetry.</h3>
+          <p class="feature-desc">
+            No audio ads, no video popups, and no creepy trackers. Fully open source, licensed under GPL v3, respecting your device battery, bandwidth, and personal privacy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Screen Showcase Tabs -->
+    <section id="experience" class="experience-section">
+      <div class="section-header">
+        <span class="section-tag">FLUID INTERFACE</span>
+        <h2 class="section-title">A Living, Breathing Music Canvas</h2>
+        <p class="section-sub">Carefully engineered UI elements with frosted layers, asymmetric radii, and organic tactile touch targets.</p>
+      </div>
+
+      <div class="tabs-container">
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="home">Home & Explore</button>
+          <button class="tab-btn" data-tab="player">Now Playing</button>
+          <button class="tab-btn" data-tab="dynamic">Dynamic Theming</button>
+          <button class="tab-btn" data-tab="gestures">Swipe & Lyrics</button>
+        </div>
+
+        <div class="tab-content active" id="tab-home">
+          <div class="tab-card">
+            <div class="tab-text">
+              <h3>Material Expressive Rhythms</h3>
+              <p>
+                From the auto-advancing tilted pill hero spotlight to 4-track stack columns and community playlists, the Home feed breaks free of monotonous card grids to deliver YouTube Music's layout variety wrapped in lush emerald glass.
+              </p>
+              <ul class="feature-list">
+                <li>✨ Auto-rotating Hero Spotlight with subtle dynamic tilt</li>
+                <li>🎵 4-Song Column Grid Carousels for rapid browsing</li>
+                <li>🎛️ Speed Dial compact tiles for instant recall</li>
+                <li>📦 Rich Featured Playlists with embedded track previews</li>
+              </ul>
+            </div>
+            <div class="tab-preview">
+              <div class="phone-frame">
+                <!-- Phone Top Status Bar & Dynamic Island -->
+                <div class="phone-status-bar">
+                  <span class="status-time">9:41</span>
+                  <div class="phone-dynamic-island">
+                    <span class="island-camera"></span>
+                    <span class="island-wave-indicator"></span>
+                  </div>
+                  <div class="status-icons">
+                    <svg class="icon-wifi" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C7.4 3 3.3 4.8 0 7.8L12 22 24 7.8C20.7 4.8 16.6 3 12 3zm0 3.5c3.6 0 6.9 1.4 9.4 3.7L12 19.9 2.6 10.2C5.1 7.9 8.4 6.5 12 6.5z"/></svg>
+                    <span class="status-network">5G</span>
+                    <div class="battery-meter"><span class="battery-fill"></span></div>
+                  </div>
+                </div>
+
+                <!-- Screen 1: Home & Explore -->
+                <div class="phone-screen active" id="screen-home">
+                  <!-- App Header -->
+                  <div class="app-top-header">
+                    <div class="app-brand-pill">
+                      <svg class="mini-logo-icon" viewBox="0 0 40 40" fill="none">
+                        <rect width="40" height="40" rx="10" fill="#122A1C"/>
+                        <path d="M10 20C10 17 12 17 12 20V20C12 23 10 23 10 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M15 20C15 13 17 13 17 20V20C17 27 15 27 15 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M20 20C20 9 22 9 22 20V20C22 31 20 31 20 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M25 20C25 14 27 14 27 20V20C27 26 25 26 25 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M30 20C30 18 32 18 32 20V20C32 22 30 22 30 20Z" stroke="#C6F53D" stroke-width="2.5" stroke-linecap="round"/>
+                      </svg>
+                      <span class="mini-brand-name">Tuneify</span>
+                    </div>
+                    <div class="header-tools">
+                      <button class="btn-mock-icon" aria-label="Search">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                      </button>
+                      <div class="mock-avatar">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=120&auto=format&fit=crop" alt="User">
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Category / Mood Filter Pills -->
+                  <div class="mock-filter-row">
+                    <span class="m-pill active">✨ For You</span>
+                    <span class="m-pill">Relax</span>
+                    <span class="m-pill">Workout</span>
+                    <span class="m-pill">Bollywood</span>
+                  </div>
+
+                  <!-- Real Music Spotlight Poster Card -->
+                  <div class="mock-hero-poster">
+                    <img class="poster-bg" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1200&auto=format&fit=crop" alt="Concert Stage">
+                    <div class="poster-backdrop-gradient"></div>
+                    <div class="poster-badge">EDITORIAL SPOTLIGHT</div>
+                    <div class="poster-info-box">
+                      <h4 class="poster-title">Arijit Singh Essentials</h4>
+                      <p class="poster-sub">50 Masterpieces • Satranga, Chaleya, Kesariya</p>
+                    </div>
+                    <button class="btn-poster-play" aria-label="Play Essentials">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="#0A1F0D"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    </button>
+                  </div>
+
+                  <!-- Quick Picks Heading -->
+                  <div class="mock-section-head">
+                    <span class="head-title">Quick Picks</span>
+                    <span class="head-sub">Recently streamed</span>
+                  </div>
+
+                  <!-- Real Music Posters Grid -->
+                  <div class="mock-posters-grid">
+                    <!-- Poster 1: Satranga -->
+                    <div class="music-card-poster">
+                      <div class="card-art-box">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Satranga" class="music-poster-img">
+                        <div class="play-overlay-icon">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="#0A1F0D"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                        </div>
+                      </div>
+                      <span class="poster-track-name">Satranga</span>
+                      <span class="poster-artist-name">Arijit Singh</span>
+                    </div>
+
+                    <!-- Poster 2: Chaleya -->
+                    <div class="music-card-poster">
+                      <div class="card-art-box">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/f4/f5/bbf4f511-3c12-c25e-a475-b6d06faa8c13/8902894362047_cover.jpg/800x800bb.jpg" alt="Chaleya" class="music-poster-img">
+                        <div class="play-overlay-icon">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="#0A1F0D"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                        </div>
+                      </div>
+                      <span class="poster-track-name">Chaleya</span>
+                      <span class="poster-artist-name">Arijit Singh</span>
+                    </div>
+
+                    <!-- Poster 3: Kesariya -->
+                    <div class="music-card-poster">
+                      <div class="card-art-box">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/13/ca/9f13ca3b-e533-03e0-f19a-f0aaa774581d/196589311191.jpg/800x800bb.jpg" alt="Kesariya" class="music-poster-img">
+                        <div class="play-overlay-icon">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="#0A1F0D"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                        </div>
+                      </div>
+                      <span class="poster-track-name">Kesariya</span>
+                      <span class="poster-artist-name">Pritam, Arijit</span>
+                    </div>
+
+                    <!-- Poster 4: Heeriye -->
+                    <div class="music-card-poster">
+                      <div class="card-art-box">
+                        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/8c/2a/f08c2aeb-3903-8738-d0a5-8c2e4547eed7/5054197711039.jpg/800x800bb.jpg" alt="Heeriye" class="music-poster-img">
+                        <div class="play-overlay-icon">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="#0A1F0D"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                        </div>
+                      </div>
+                      <span class="poster-track-name">Heeriye</span>
+                      <span class="poster-artist-name">Jasleen Royal</span>
+                    </div>
+                  </div>
+
+                  <!-- Floating Frosted Glass Mini-Player -->
+                  <div class="mock-mini-player">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Thumb" class="mini-art">
+                    <div class="mini-meta">
+                      <span class="mini-title">Satranga</span>
+                      <span class="mini-artist">Arijit Singh • Animal</span>
+                    </div>
+                    <div class="mini-actions">
+                      <div class="mini-waves">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <button class="mini-play-btn" aria-label="Pause">
+                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#0A1F0D"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                      </button>
+                    </div>
+                    <div class="mini-progress-bar"><div class="mini-progress-fill"></div></div>
+                  </div>
+
+                  <!-- Bottom Navigation Dock -->
+                  <div class="mock-bottom-nav">
+                    <div class="bnav-item active">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                      <span>Home</span>
+                    </div>
+                    <div class="bnav-item">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                      <span>Explore</span>
+                    </div>
+                    <div class="bnav-item">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                      <span>Library</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 2: Now Playing (Player) -->
+                <div class="phone-screen" id="screen-player">
+                  <div class="player-screen-top">
+                    <button class="btn-mock-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+                    <div class="player-top-title">
+                      <span class="source-tag">PLAYING FROM PLAYLIST</span>
+                      <span class="source-name">Arijit Singh Essentials</span>
+                    </div>
+                    <button class="btn-mock-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg></button>
+                  </div>
+
+                  <!-- Large Stadium Artwork Container with Ambient Glow -->
+                  <div class="player-art-stadium-box">
+                    <div class="player-glow-aura"></div>
+                    <div class="stadium-art-wrapper">
+                      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Satranga" class="player-stadium-img">
+                      <div class="stadium-glass-sheen"></div>
+                    </div>
+                  </div>
+
+                  <!-- Track Meta -->
+                  <div class="player-track-row">
+                    <div class="ptrack-info">
+                      <h3 class="ptrack-title">Satranga</h3>
+                      <p class="ptrack-sub">Arijit Singh • Animal (Soundtrack)</p>
+                    </div>
+                    <div class="ptrack-buttons">
+                      <button class="btn-ptrack-like active"><svg width="15" height="15" viewBox="0 0 24 24" fill="#C6F53D"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                    </div>
+                  </div>
+
+                  <!-- Scrubber -->
+                  <div class="player-scrubber-mock">
+                    <div class="scrub-bar"><div class="scrub-fill-v2" style="width: 58%"></div><div class="scrub-dot" style="left: 58%"></div></div>
+                    <div class="scrub-labels"><span>2:18</span><span>4:32</span></div>
+                  </div>
+
+                  <!-- Controls -->
+                  <div class="player-controls-row">
+                    <button class="ctl-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg></button>
+                    <button class="ctl-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg></button>
+                    <button class="ctl-play-main"><svg width="18" height="18" viewBox="0 0 24 24" fill="#0A1F0D"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg></button>
+                    <button class="ctl-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg></button>
+                    <button class="ctl-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg></button>
+                  </div>
+
+                  <!-- Synced Lyrics Peek Pill -->
+                  <div class="lyrics-peek-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                    <span>Swipe up for Synchronized Lyrics</span>
+                  </div>
+                </div>
+
+                <!-- Screen 3: Dynamic Theming -->
+                <div class="phone-screen" id="screen-dynamic">
+                  <div class="dynamic-screen-head">
+                    <span class="dyn-tag">PALETTE EXTRACTION</span>
+                    <h4 class="dyn-title">Live Harmonic Seeds</h4>
+                  </div>
+
+                  <!-- Selectable Artist/Album Swatch Chips -->
+                  <div class="dyn-swatches-row">
+                    <button class="btn-swatch active" data-theme="arijit">
+                      <span class="swatch-dot dot-arijit"></span>
+                      <span>Arijit</span>
+                    </button>
+                    <button class="btn-swatch" data-theme="weeknd">
+                      <span class="swatch-dot dot-weeknd"></span>
+                      <span>Weeknd</span>
+                    </button>
+                    <button class="btn-swatch" data-theme="dua">
+                      <span class="swatch-dot dot-dua"></span>
+                      <span>Dua</span>
+                    </button>
+                    <button class="btn-swatch" data-theme="diljit">
+                      <span class="swatch-dot dot-diljit"></span>
+                      <span>Diljit</span>
+                    </button>
+                  </div>
+
+                  <!-- Extracted Palette Showcase Card -->
+                  <div class="dyn-preview-card" id="dynPreviewCard">
+                    <div class="dyn-card-glow" id="dynCardGlow"></div>
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Theme Art" id="dynThemeArt" class="dyn-theme-img">
+                    <div class="dyn-meta-box">
+                      <h4 id="dynSongTitle" class="dyn-song">Satranga</h4>
+                      <p id="dynArtistTitle" class="dyn-artist">Arijit Singh • Animal</p>
+                    </div>
+                  </div>
+
+                  <!-- Extracted Palette Chips Display -->
+                  <div class="palette-swatches-grid">
+                    <div class="pal-chip"><span class="chip-color c-dominant"></span><span class="chip-label">Dominant</span></div>
+                    <div class="pal-chip"><span class="chip-color c-vibrant"></span><span class="chip-label">Vibrant</span></div>
+                    <div class="pal-chip"><span class="chip-color c-surface"></span><span class="chip-label">Surface</span></div>
+                    <div class="pal-chip"><span class="chip-color c-accent"></span><span class="chip-label">Accent</span></div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Swipe & Lyrics -->
+                <div class="phone-screen" id="screen-gestures">
+                  <div class="lyrics-screen-head">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/68/8a/6e688aab-08e5-98f0-fd9d-f2d79c16657b/8903431969415_cover.jpg/800x800bb.jpg" alt="Satranga" class="lyrics-mini-thumb">
+                    <div class="lyrics-head-meta">
+                      <span class="lhm-title">Satranga</span>
+                      <span class="lhm-artist">Word-by-word synced</span>
+                    </div>
+                    <span class="badge-karaoke">LIVE</span>
+                  </div>
+
+                  <!-- Lyrics Synchronized Stream -->
+                  <div class="lyrics-stream-container">
+                    <div class="lyric-line faded-1">Aadha tera aadha mera saari raat ka taara</div>
+                    <div class="lyric-line faded-2">Khoya khoya rehta hai dil tere bina bechara</div>
+                    <div class="lyric-line active-line">
+                      <span class="singing-sparkle">✨</span>
+                      <span>Tere mere darmiyaan yeh kaisa silsila hai</span>
+                    </div>
+                    <div class="lyric-line upcoming-1">Faasle mit gaye toh kaisa gila hai</div>
+                    <div class="lyric-line upcoming-2">Hum safar ban gaye toh manzil kahan hai</div>
+                  </div>
+
+                  <div class="gesture-swipe-guide">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    <span>Swipe left to return to full album art</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Release Section -->
+    <section id="download" class="download-section">
+      <div class="download-card glass-glow">
+        <div class="download-badge">RELEASE V1.0.1</div>
+        <h2 class="download-title">Ready to Elevate Your Listening?</h2>
+        <p class="download-desc">
+          Download the latest Tuneify APK directly to your Android device. Compatible with Android 8.0 (Oreo) through Android 15+.
+        </p>
+
+        <div class="download-options">
+          <a href="https://github.com/VivxKumar07/Tuneify/releases/download/v1.0.1/Tuneify_v1.0.1_release.apk" class="btn-download-primary">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <div class="btn-dl-text">
+              <span class="dl-title">Download Tuneify v1.0.1 APK</span>
+              <span class="dl-sub">R8 Minified Release Build (Universal GMS)</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/VivxKumar07/Tuneify/releases/tag/v1.0.1" target="_blank" rel="noopener" class="btn-download-ghost">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            <div class="btn-dl-text">
+              <span class="dl-title">View GitHub Release v1.0.1</span>
+              <span class="dl-sub">Changelog & All Assets</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="checksum-info">
+          <span>License: <strong>GNU GPL v3</strong></span>
+          <span>•</span>
+          <span>Platform: <strong>Android 8.0+</strong></span>
+          <span>•</span>
+          <span>Architecture: <strong>arm64-v8a / armeabi-v7a / x86_64</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discord Community Server Section -->
+    <section id="discord" class="discord-showcase-section">
+      <div class="section-header">
+        <span class="section-tag">OFFICIAL COMMUNITY</span>
+        <h2 class="section-title">Join the Tuneify Discord</h2>
+        <p class="section-sub">
+          Connect directly with developers and audiophiles, follow real-time GitHub commit feeds, test experimental builds, and request new features.
+        </p>
+      </div>
+
+      <div class="discord-server-hub">
+        <!-- Discord UI Mockup Window -->
+        <div class="discord-window-frame">
+          <!-- Discord Titlebar -->
+          <div class="discord-titlebar">
+            <div class="window-dots">
+              <span class="dot-red"></span>
+              <span class="dot-yellow"></span>
+              <span class="dot-green"></span>
+            </div>
+            <div class="discord-title-text">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#5865F2"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+              <span>Tuneify Discord — #github-logs</span>
+            </div>
+          </div>
+
+          <div class="discord-inner-body">
+            <!-- Discord Left Channel Sidebar -->
+            <div class="discord-channels-col">
+              <div class="server-header-card">
+                <img src="tuneify_discord_logo.svg" alt="Tuneify Server Logo" class="server-avatar-img">
+                <div class="server-info-text">
+                  <h4 class="server-name">Tuneify Community <svg class="verified-badge" width="14" height="14" viewBox="0 0 24 24" fill="#C6F53D"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></h4>
+                  <span class="server-members-count"><span class="green-online-dot"></span> 1,280 Online</span>
+                </div>
+              </div>
+
+              <div class="channel-group">
+                <span class="group-title">📌 INFORMATION &amp; RULES</span>
+                <div class="channel-item"><span class="ch-hash">#</span> welcome-and-rules</div>
+                <div class="channel-item"><span class="ch-hash">#</span> announcements</div>
+                <div class="channel-item"><span class="ch-hash">#</span> releases-apk</div>
+              </div>
+
+              <div class="channel-group">
+                <span class="group-title">🛠️ DEVELOPMENT</span>
+                <div class="channel-item active"><span class="ch-hash">#</span> github-logs</div>
+                <div class="channel-item"><span class="ch-hash">#</span> bug-reports</div>
+                <div class="channel-item"><span class="ch-hash">#</span> feature-requests</div>
+              </div>
+
+              <div class="channel-group">
+                <span class="group-title">💬 COMMUNITY</span>
+                <div class="channel-item"><span class="ch-hash">#</span> general-chat</div>
+                <div class="channel-item"><span class="ch-hash">#</span> music-lounge</div>
+                <div class="channel-item voice"><span class="ch-icon">🔊</span> Audiophile Lounge</div>
+              </div>
+            </div>
+
+            <!-- Discord Chat / Webhook Feed -->
+            <div class="discord-chat-col">
+              <div class="chat-header-bar">
+                <span class="chat-hash">#</span>
+                <span class="chat-title">github-logs</span>
+                <span class="chat-desc">Automated commits, pulls, and releases from VivxKumar07/Tuneify</span>
+              </div>
+
+              <div class="discord-messages-stream">
+                <!-- GitHub Webhook Message 1 -->
+                <div class="discord-msg">
+                  <div class="msg-avatar-box">
+                    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" class="bot-avatar">
+                  </div>
+                  <div class="msg-content-box">
+                    <div class="msg-user-row">
+                      <span class="msg-author">GitHub</span>
+                      <span class="bot-badge">BOT</span>
+                      <span class="msg-timestamp">Today at 9:41 PM</span>
+                    </div>
+
+                    <!-- Webhook Embed Box -->
+                    <div class="discord-embed github-embed">
+                      <div class="embed-border-stripe"></div>
+                      <div class="embed-body">
+                        <div class="embed-author-line">
+                          <img src="https://avatars.githubusercontent.com/u/10000000?v=4" alt="VivxKumar" class="embed-author-icon">
+                          <span>[Tuneify:main] 3 new commits</span>
+                        </div>
+                        <ul class="commit-list">
+                          <li><code>7f2b90a</code> - feat(ui): add high-res real music posters &amp; modern status bar (<a href="https://github.com/VivxKumar07/Tuneify" target="_blank" rel="noopener" class="embed-link">@vivxkumar</a>)</li>
+                          <li><code>e41c88d</code> - feat(player): fluid liquid glass stadium media player (<a href="https://github.com/VivxKumar07/Tuneify" target="_blank" rel="noopener" class="embed-link">@vivxkumar</a>)</li>
+                          <li><code>a90c5b3</code> - feat(audio): bit-perfect DSP and gapless streaming (<a href="https://github.com/VivxKumar07/Tuneify" target="_blank" rel="noopener" class="embed-link">@vivxkumar</a>)</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- GitHub Webhook Message 2: Release Notification -->
+                <div class="discord-msg">
+                  <div class="msg-avatar-box">
+                    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" class="bot-avatar">
+                  </div>
+                  <div class="msg-content-box">
+                    <div class="msg-user-row">
+                      <span class="msg-author">GitHub</span>
+                      <span class="bot-badge">BOT</span>
+                      <span class="msg-timestamp">Today at 9:43 PM</span>
+                    </div>
+
+                    <div class="discord-embed release-embed">
+                      <div class="embed-border-stripe stripe-lime"></div>
+                      <div class="embed-body">
+                        <span class="embed-release-title">🎉 Release v1.0.1 — Pure Liquid Glass Experience</span>
+                        <p class="embed-release-desc">
+                          The official production build of Tuneify is live! Featuring Material Expressive rhythms, YouTube Music catalog access, dynamic palette extraction, and bit-perfect audio streaming.
+                        </p>
+                        <div class="embed-download-field">
+                          <span class="field-label">Assets:</span>
+                          <span class="field-val"><code>Tuneify_v1.0.1_release.apk</code> (24.8 MB)</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Message Input Bar -->
+              <div class="discord-input-box">
+                <span class="input-placeholder">Send a message to #github-logs (Read-Only Channel)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Discord CTA Banner -->
+        <div class="discord-cta-card">
+          <div class="cta-left">
+            <h3>Ready to Join the Tuneify Community?</h3>
+            <p>Get instant role verification, share song recommendations, talk directly with the developer, and get bug fixes before anyone else.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://discord.gg/tuneify" target="_blank" rel="noopener" class="btn-join-discord">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+              <span>Join Discord Server</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community & Open Source Section -->
+    <section id="community" class="community-section">
+      <div class="section-header">
+        <span class="section-tag">OPEN SOURCE & ETHICAL</span>
+        <h2 class="section-title">Built with the Community</h2>
+        <p class="section-sub">
+          Tuneify stands on the shoulders of giants. We proudly honor the open-source creators who made this project possible.
+        </p>
+      </div>
+
+      <div class="credits-grid">
+        <div class="credit-card">
+          <h4>Tuneify Discord Community</h4>
+          <p>
+            Connect directly with active listeners, request features, report issues, and discuss audiophile sound tweaks in our official Discord server.
+          </p>
+          <div style="margin-top: 12px;">
+            <a href="https://discord.gg/tuneify" target="_blank" rel="noopener" class="btn-discord" style="display: inline-flex;">
+              Join Discord Server
+            </a>
+          </div>
+        </div>
+
+        <div class="credit-card">
+          <h4>Echo Music</h4>
+          <p>
+            Heartfelt gratitude to <strong>iad1tya</strong> and the Echo Music contributors for the exceptional foundation in YouTube Music integration, audio caching, and player stability.
+          </p>
+        </div>
+
+        <div class="credit-card">
+          <h4>InnerTube API</h4>
+          <p>
+            Powered by YouTube InnerTube extractor logic for fetching high-resolution album artwork, fast recommendations, and synchronized lyrics.
+          </p>
+        </div>
+
+        <div class="credit-card">
+          <h4>Material Expressive</h4>
+          <p>
+            Inspired by modern Android fluid motions, asymmetric stadium shapes, and harmonic dynamic color extraction algorithms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-wrapper">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <span class="brand-name">Tuneify</span>
+        </div>
+        <p class="footer-tagline">
+          Liquid glass music player crafted with passion for privacy, aesthetics, and sound quality.
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <p>© 2026 Tuneify Team. Released under the <a href="https://www.gnu.org/licenses/gpl-3.0.en.html" target="_blank" rel="noopener">GNU General Public License v3.0</a>.</p>
+        <p>Built for the music community with ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
